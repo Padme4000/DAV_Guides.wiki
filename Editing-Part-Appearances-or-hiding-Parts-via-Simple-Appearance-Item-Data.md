@@ -42,7 +42,7 @@ Be sure to check if the parts you removed caused any gaps in the mesh, not all w
 
 Once you're happy with what you edited, go to File > Export as Mod
 
-# Alternative Method
+# Alternative Method via Simple Appearance Item Data
 
 Not sure if other mods need to edit these PartBlueprint files, but it seems this method also works if you ever have mods clashing with your own.
 
