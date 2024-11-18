@@ -1,3 +1,5 @@
+# Editing the Part Appearance Directly
+
 Part appearances are what tells the game what parts go together for an outfit.
 
 For example these two mods I released edit these files:
@@ -36,4 +38,16 @@ When you know which ones you want to remove, go back to the first file and press
 
 Save your project, then click launch to test in game. 
 
+Be sure to check if the parts you removed caused any gaps in the mesh, not all will have gaps but sadly some do.
+
 Once you're happy with what you edited, go to File > Export as Mod
+
+# Alternative Method
+
+Not sure if other mods need to edit these PartBlueprint files, but it seems this method also works if you ever have mods clashing with your own.
+
+When you open the AppearanceItemData section of the PartBlueprint and click the three dots to open asset. Clear the Blueprint line of the newly opened asset by going to the three dots and Clear assigned object. So far from testing this does seem to work as well.
+
+For some outfits which have AltFeminineAppearanceItemData as well, this will mean editing more outfits. 
+
+![image three](https://github.com/user-attachments/assets/308cd44a-d7e6-4de6-821e-f8868ff47f33)
