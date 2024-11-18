@@ -33,3 +33,7 @@ Now look through the mesh parts the same way as above.
 When you know which ones you want to remove, go back to the first file and press X next to the parts you want to remove like the image below. For example when I wanted to remove the jacket and bag I removed the two I put a colour box around.
 
 ![image two](https://github.com/user-attachments/assets/c8f2da3b-3528-410d-a33f-58158a9b45a8)
+
+Save your project, then click launch to test in game. 
+
+Once you're happy with what you edited, go to File > Export as Mod
