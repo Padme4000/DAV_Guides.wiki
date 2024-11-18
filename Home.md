@@ -4,6 +4,8 @@ Currently you can find them [here](https://github.com/wavebend/FrostyToolsuite/r
 
 Follow this [guide](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFhoFYPJr25b_wADC5kiNSU/edit?pli=1&tab=t.0#heading=h.kvak42tu0v94) by PinkyDude to get Frosty Editor/Mod Manager working
 
+Guides by other People:
+
 My Guides:
 
 [Editing Part Appearances](https://github.com/Padme4000/DAV_Guides/wiki/Editing-Part-Appearances)
