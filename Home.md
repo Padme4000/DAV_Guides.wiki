@@ -7,6 +7,7 @@ Follow this [guide](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFho
 Guides by other People:
 
 [Qunari Horn Texture Reference Guide](https://github.com/gssmods/DAV-Modding-Guides/wiki/Qunari-Horn-Texture-Reference-Guide) by gssmods 
+* this goes over Qunari Horn textures
 
 My Guides:
 
