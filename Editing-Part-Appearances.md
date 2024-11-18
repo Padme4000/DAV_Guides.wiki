@@ -12,7 +12,7 @@ If you type in the search "prtapp_armor_" it will help you find them quicker. As
 
 The ones we want to edit are the PartBlueprint file type
 
-![](https://i.imgur.com/xpL5Ws1.png)
+![image one](https://github.com/user-attachments/assets/ae909bf8-4689-4905-a261-f9a5a8124983)
 
 The above is open to the one I edited for my Rook mod.
 
@@ -24,4 +24,12 @@ Then AppearanceItemData if there is a femme version of the outfit you will also 
 
 In this example that is greyed out so only has one variation. 
 
-[![Watch the video]()](https://i.imgur.com/NoeHN8i.mp4)
+Video below shows how to navigate to the mesh from this file.
+
+https://github.com/user-attachments/assets/ce7cda82-4d48-42b6-ac64-c65988ea7655
+
+Now look through the mesh parts the same way as above.
+
+When you know which ones you want to remove, go back to the first file and press X next to the parts you want to remove like the image below. For example when I wanted to remove the jacket and bag I removed the two I put a colour box around.
+
+![image two](https://github.com/user-attachments/assets/c8f2da3b-3528-410d-a33f-58158a9b45a8)
