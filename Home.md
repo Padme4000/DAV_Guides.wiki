@@ -6,6 +6,8 @@ Follow this [guide](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFho
 
 Guides by other People:
 
+[Qunari Horn Texture Reference Guide](https://github.com/gssmods/DAV-Modding-Guides/wiki/Qunari-Horn-Texture-Reference-Guide) by gssmods 
+
 My Guides:
 
 [Editing Part Appearances](https://github.com/Padme4000/DAV_Guides/wiki/Editing-Part-Appearances)
