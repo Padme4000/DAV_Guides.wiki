@@ -50,4 +50,5 @@ When you open the AppearanceItemData section of the PartBlueprint and click the 
 
 For some outfits which have AltFeminineAppearanceItemData as well, this will mean editing more outfits. 
 
-![image three](https://github.com/user-attachments/assets/308cd44a-d7e6-4de6-821e-f8868ff47f33)
+![image three](https://github.com/user-attachments/assets/71ced7c8-f920-4a84-a368-3796328bc6aa)
+
