@@ -1,5 +1,3 @@
-Home Page for the Guides I write.
-
 First you want the most up to date version of the Frosty version that supports Dragon Age Veilguard
 
 Currently you can find them [here](https://github.com/wavebend/FrostyToolsuite/releases)
