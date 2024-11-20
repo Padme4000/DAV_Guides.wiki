@@ -1,6 +1,4 @@
-Note if reading this before the mod release, when released it will have a link to it.
-
-So with the use of my Character Creation Expanded I have added 12 new hair colours. This is the maximum amount the UI currently allows. 
+So with the use of my [Character Creation Expanded](https://www.nexusmods.com/dragonagetheveilguard/mods/587) I have added 12 new hair colours. This is the maximum amount the UI currently allows. 
 
 Download the fbproject from my mod page under Optional Files. The one you want is 12 more hair colours.
 
