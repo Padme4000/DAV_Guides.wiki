@@ -27,8 +27,6 @@ If a negative like -40% you would put 0.4 in the box listed as positive in this 
 
 Example in image would be 0.4 in NosePositionBack and 0 in NosePositionForward
 
-Note that this value may change in game. Mine was set to 0.45 for -45 and in game was -75
-
 ## Height
 
 * Positive Values = NosePositionDown
@@ -42,6 +40,12 @@ Example in the image would be 0.3 in NosePositionDown and 0 in NosePositionUp
 * Negatives Values = NoseScaleDown
 
 Example in the image would be 0.55 in NoseScaleUp and 0 in NoseScaleDown
+
+This one seems to vary in how it changes so I can't give you an accurate number you'd have to adjust for sadly.
+
+as 0.45 became 0.75
+0.15 became 0.2
+
 
 ##Crookedness
 
@@ -121,9 +125,7 @@ Example in image would be 0.3 in NoseTipForward and 0 in NoseTipBack
 * Positive Values = NoseTipUp
 * Negatives Values = NoseTipDown
 
-Example in image would be 0.4 in NoseTipDown and 0 in NoseTipUp
-
-With my custom preset 0.5 became 0.6 so just aware if it changes slightly in game.
+So this value actually increases in game most of the time by 10% so if your in game value is -40% you would make it 0.3 in NoseTipDown and 0 in NoseTipUp. I had one instance where it only went up 5% but much closer in value than the other value that doesn't stay the same.
 
 ## Left/Right
 
