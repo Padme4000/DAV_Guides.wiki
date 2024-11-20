@@ -22,15 +22,15 @@ If a negative like -40% you would put 0.4 in the box listed as positive in this 
 
 ## Depth
 
-* Minus values = NosePositionBack
-* Positive values = NosePositionForward
+* Positive Values = NosePositionForward
+* Negatives values = NosePositionBack
 
 Example in image would be 0.4 in NosePositionBack and 0 in NosePositionForward
 
 ## Height
 
-* Minus Values = NosePositionUp
 * Positive Values = NosePositionDown
+* Negatives Values = NosePositionUp
 
 Example in the image would be 0.3 in NosePositionDown and 0 in NosePositionUp
 
