@@ -1,6 +1,4 @@
-Note if reading this before the mod release, when released it will have a link to it.
-
-So with the use of my Character Creation Expanded I have added new Nose slots. You can use these to make your rooks noses into presets if you want to share them.
+So with the use of my [Character Creation Expanded](https://www.nexusmods.com/dragonagetheveilguard/mods/587) I have added new Nose slots. You can use these to make your rooks noses into presets if you want to share them.
 
 Now let's go over what is what in CC so you will know what to input in our Nose Preset file.
 
