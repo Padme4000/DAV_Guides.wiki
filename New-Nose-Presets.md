@@ -80,6 +80,8 @@ Example in the image would be 0.5 in NoseNasalBoneNarrow and 0 in NoseNasalBoneW
 * Positive Values = NoseBridgeUp
 * Negatives Values = NoseBridgeDown
 
+had to work this one out manually due to all presets being at 0
+
 Example in the image would be 0 in both.
 
 ## Horizontal Position
