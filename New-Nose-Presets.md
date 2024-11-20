@@ -22,29 +22,29 @@ If a negative like -40% you would put 0.4 in the box listed as positive in this 
 
 ## Depth
 
-Minus values = NosePositionBack
-Positive values = NosePositionForward
+* Minus values = NosePositionBack
+* Positive values = NosePositionForward
 
 Example in image would be 0.4 in NosePositionBack and 0 in NosePositionForward
 
 ## Height
 
-Minus Values = NosePositionUp
-Positive Values = NosePositionDown
+* Minus Values = NosePositionUp
+* Positive Values = NosePositionDown
 
 Example in the image would be 0.3 in NosePositionDown and 0 in NosePositionUp
 
 ## Size
 
-Positive Values = NoseScaleUp
-Negatives Values = NoseScaleDown
+* Positive Values = NoseScaleUp
+* Negatives Values = NoseScaleDown
 
 Example in the image would be 0.55 in NoseScaleUp and 0 in NoseScaleDown
 
 ##Crookedness
 
-Positive Values = NoseCrookedNoseL
-Negatives Values = NoseCrookedNoseR
+* Positive Values = NoseCrookedNoseL
+* Negatives Values = NoseCrookedNoseR
 
 Example in image would be 0 in both.
 
@@ -54,22 +54,22 @@ Example in image would be 0 in both.
 
 ## Depth
 
-Positive Values = NoseNasalBoneForward
-Negatives Values = NoseNasalBoneBack
+* Positive Values = NoseNasalBoneForward
+* Negatives Values = NoseNasalBoneBack
 
 Example in image would be 0.2 in NoseNasalBoneForward and 0 in NoseNasalBoneBack
 
 ## Height
 
-Positive Values = NoseNasalBoneUp
-Negatives Values = NoseNasalBoneDown
+* Positive Values = NoseNasalBoneUp
+* Negatives Values = NoseNasalBoneDown
 
 Example in the image would be 0.8 in NoseNasalBoneDown and 0 in NoseNasalBoneUp
 
 ## Width
 
-Positive Values = NoseNasalBoneWide
-Negatives Values = NoseNasalBoneNarrow
+* Positive Values = NoseNasalBoneWide
+* Negatives Values = NoseNasalBoneNarrow
 
 Example in the image would be 0.5 in NoseNasalBoneNarrow and 0 in NoseNasalBoneWide
 
@@ -77,29 +77,29 @@ Example in the image would be 0.5 in NoseNasalBoneNarrow and 0 in NoseNasalBoneW
 
 ## Vertical Position
 
-Positive Values = NoseBridgeUp
-Negatives Values = NoseBridgeDown
+* Positive Values = NoseBridgeUp
+* Negatives Values = NoseBridgeDown
 
 Example in the image would be 0 in both.
 
 ## Horizontal Position
 
-Positive Values = NoseBridgeRight
-Negatives Values = NoseBridgeLeft
+* Positive Values = NoseBridgeRight
+* Negatives Values = NoseBridgeLeft
 
 Example in the image would be 0.4 in NoseBridgeRight and 0 in NoseBridgeLeft
 
 ## Width
 
-Positive Values = NoseBridgeWide
-Negatives Values = NoseBridgeNarrow
+* Positive Values = NoseBridgeWide
+* Negatives Values = NoseBridgeNarrow
 
 Example in image would be 0.2 in NoseBridgeWide and 0 in NoseBridgeNarrow
 
 ## Depth
 
-Positive Values = NoseBridgeForward
-Negatives Values = NoseBridgeBack
+* Positive Values = NoseBridgeForward
+* Negatives Values = NoseBridgeBack
 
 Example in image would be 0 in both
 
@@ -107,15 +107,15 @@ Example in image would be 0 in both
 
 ## Depth
 
-Positive Values = NoseTipForward
-Negatives Values = NoseTipBack
+* Positive Values = NoseTipForward
+* Negatives Values = NoseTipBack
 
 Example in image would be 0.3 in NoseTipForward and 0 in NoseTipBack
 
 ## Up/Down
 
-Positive Values = NoseTipUp
-Negatives Values = NoseTipDown
+* Positive Values = NoseTipUp
+* Negatives Values = NoseTipDown
 
 Example in image would be 0.4 in NoseTipDown and 0 in NoseTipUp
 
@@ -123,20 +123,20 @@ Example in image would be 0.4 in NoseTipDown and 0 in NoseTipUp
 
 This value is sadly 0 for all presets so not sure what is positive/negative
 
-NoseTipRight
-NoseTipLeft
+* NoseTipRight
+* NoseTipLeft
 
 ## Width
 
-Positive Values = NoseTipWide
-Negatives Values = NoseTipNarrow
+* Positive Values = NoseTipWide
+* Negatives Values = NoseTipNarrow
 
 Example in image would be 0.6 in NoseTipWide and 0 in NoseTipNarrow
 
 ## Rotation
 
-Positive Values = NoseEndRotateDown
-Negatives Values = NoseEndRotateUp
+* Positive Values = NoseEndRotateDown
+* Negatives Values = NoseEndRotateUp
 
 Example in image would be 0.2 in NoseEndRotateUp and 0 in NoseEndRotateDown
 
@@ -146,21 +146,21 @@ Example in image would be 0.2 in NoseEndRotateUp and 0 in NoseEndRotateDown
 
 ## Size 
 
-Positive Values = NoseNostrilScaleUp
-Negatives Values = NoseNostrilScaleDown
+* Positive Values = NoseNostrilScaleUp
+* Negatives Values = NoseNostrilScaleDown
 
 Example in image would be 0.5 in NoseNostrilScaleUp and 0 in NoseNostrilScaleDown
 
 ## Width
 
-Positive Values = NoseNostrilWide
-Negatives Values = NoseNostrilNarrow
+* Positive Values = NoseNostrilWide
+* Negatives Values = NoseNostrilNarrow
 
 Example in image would be 0.5 in NoseNostrilWide and 0 in NoseNostrilNarrow
 
 ## Depth
 
-Positive Values = NoseNostrilForward
-Negatives Values = NoseNostrilBackward
+* Positive Values = NoseNostrilForward
+* Negatives Values = NoseNostrilBackward
 
 Example in image would be 0.5 in NoseNostrilForward and 0 in NoseNostrilBackward
