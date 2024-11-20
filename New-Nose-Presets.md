@@ -27,6 +27,8 @@ If a negative like -40% you would put 0.4 in the box listed as positive in this 
 
 Example in image would be 0.4 in NosePositionBack and 0 in NosePositionForward
 
+Note that this value may change in game. Mine was set to 0.45 for -45 and in game was -75
+
 ## Height
 
 * Positive Values = NosePositionDown
@@ -120,6 +122,8 @@ Example in image would be 0.3 in NoseTipForward and 0 in NoseTipBack
 * Negatives Values = NoseTipDown
 
 Example in image would be 0.4 in NoseTipDown and 0 in NoseTipUp
+
+With my custom preset 0.5 became 0.6 so just aware if it changes slightly in game.
 
 ## Left/Right
 
