@@ -14,7 +14,12 @@ A note if your nose shape value is 0 in a section then you want it null in both 
 
 If a positive value like 55% you would put 0.55 in the box listed as positive in this guide.
 
-If a negative like -40% you would put 0.4 in the box listed as positive in this guide.
+If a negative like -40% you would put 0.4 in the box listed as negative in this guide.
+
+Once you open a nose preset you will be met with:
+![2024-11-20_23h16_57](https://github.com/user-attachments/assets/9826a86d-2839-4603-b80b-3de7026a0e65)
+
+You want to expand FeatureParams and then all the numbers, then follow this guide for what values. Make sure to have an in game image of your nose parameters to go off of.
 
 # Nose Shape
 
