@@ -44,7 +44,7 @@ So what I do first is pick my Midtone, click on Export to Clipboard and then rig
 
 Repeat for shadow and highlights following the tips above.
 
-Save the project. Press launch to test your colour(s) in game.
+Save the project.
 
 When happy with the colours go to File > Export to Mod
 
@@ -55,7 +55,11 @@ Feel free to change anything that is already filled in. I just left in examples.
 
 The "no icon" is if you want to add a small icon to your mods, that makes them easier to identify in the mod manager.
 
-The other images are for showing previews of your mod.
+The other images are for showing previews of your mod. Which you can add after testing in game. So don't close Frosty editor yet.
+
+Open Mod Manager, load your mod below my CCE in the load order so it overrides my hair colours, launch the game and see your hair colours.
+
+If you want to then add images to your mod, go back into editor File > Export to Mod and add your images before saving again.
 
 Happy Modding!
 
