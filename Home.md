@@ -20,6 +20,9 @@ Follow this [guide](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFho
 [New Nose Presets](https://github.com/Padme4000/DAV_Guides/wiki/New-Nose-Presets)
 * how to use my [CCE Framework](https://www.nexusmods.com/dragonagetheveilguard/mods/587) to make new nose presets. 
 
+[Editing Textures in Veilguard (video)](https://youtu.be/W-9U4co1Zfs)
+* Silent video about editing textures in veilguard. Using the crow casual BCLR/Diffuse as an example. It does not cover location of all textures.
+
 # My References:
 
 [Best Armours Clothing to Replace](https://github.com/Padme4000/DAV_Guides/wiki/Best-Armours-Clothing-to-Replace)
