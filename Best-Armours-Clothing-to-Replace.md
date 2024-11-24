@@ -33,8 +33,8 @@ Part Appearance:
 * Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_01
 
 Mesh:
-*factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_bodycoat_model.rgz_mesh
-*factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_coat_cloth.rgz_mesh
+* factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_bodycoat_model.rgz_mesh
+* factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_coat_cloth.rgz_mesh
 
 Femme Mesh: 
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_bodycoat_model.rgz_mesh
