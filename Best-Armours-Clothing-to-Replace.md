@@ -22,3 +22,31 @@ Mage
 
 Rogue
 * PrtApp_Armor_GEN_a_BDY_GEN_ROG_01_worn
+
+# N7 Free Update Armours
+
+These are completely unique to Rook, so when mesh editing is possible you can edit these meshes. + their part appearances.
+
+## Jacket: 
+
+### Part Appearance:
+* Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_01
+
+### Mesh:
+*factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_bodycoat_model.rgz_mesh
+*factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_coat_cloth.rgz_mesh
+
+### Femme Mesh: 
+* factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_bodycoat_model.rgz_mesh
+* factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_coat_cloth.rgz_mesh
+
+## No Jacket:
+
+### Part Appearance:
+* Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_02
+
+### Mesh:
+* factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_model.rgz_mesh
+
+### Femme Mesh:
+* factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_model.rgz_mesh
