@@ -13,7 +13,9 @@ My Guides:
 
 [Editing Part Appearances](https://github.com/Padme4000/DAV_Guides/wiki/Editing-Part-Appearances)
 * This is for removing parts from outfits where they are separated into parts. This is not mesh editing.
+
 [New Hair Colours](https://github.com/Padme4000/DAV_Guides/wiki/New-Hair-Colours)
 * How to use my [CCE Framework](https://www.nexusmods.com/dragonagetheveilguard/mods/587) to make new hair colours
+
 [New Nose Presets](https://github.com/Padme4000/DAV_Guides/wiki/New-Nose-Presets)
 * how to use my [CCE Framework](https://www.nexusmods.com/dragonagetheveilguard/mods/587) to make new nose presets. 
