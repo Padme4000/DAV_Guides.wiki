@@ -59,3 +59,20 @@ Part Appearance:
 Meshes:
 * factions/generic/appearances/a_hlm_gen_agt_01/models/a_hlm_gen_agt_01_model.rgz_mesh
 * factions/generic/appearances/a_hlm_gen_agt_01/models/a_hlm_gen_agt_01_sock_model.wrap_mesh
+
+# Faction Casuals
+
+The casuals Rooks get can be some of the best options to replace. I will note if the mesh is unique as well in this list.
+
+## Crows
+
+Part Appearance + Textures are unique to Rook
+
+Part Appearance:
+* Gameplay/Equipment/Casual/PartAppearance/PrtApp_Casual_AC_a_BDY_CRW_BSE_01
+
+Mesh:
+* factions/crows/appearances/a_bdy_crw_bse_02/models/a_bdy_crw_bse_02_model.rgz_mesh
+
+Femme Mesh:
+* factions/crows/appearances/a_bdy_crw_bse_02/models/a_bdy_crw_bse_fem_02_model.rgz_mesh
