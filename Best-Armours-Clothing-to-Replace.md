@@ -29,24 +29,24 @@ These are completely unique to Rook, so when mesh editing is possible you can ed
 
 ## Jacket: 
 
-### Part Appearance:
+Part Appearance:
 * Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_01
 
-### Mesh:
+Mesh:
 *factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_bodycoat_model.rgz_mesh
 *factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_coat_cloth.rgz_mesh
 
-### Femme Mesh: 
+Femme Mesh: 
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_bodycoat_model.rgz_mesh
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_coat_cloth.rgz_mesh
 
 ## No Jacket:
 
-### Part Appearance:
+Part Appearance:
 * Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_02
 
-### Mesh:
+Mesh:
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_01_model.rgz_mesh
 
-### Femme Mesh:
+Femme Mesh:
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_model.rgz_mesh
