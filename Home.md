@@ -19,3 +19,8 @@ My Guides:
 
 [New Nose Presets](https://github.com/Padme4000/DAV_Guides/wiki/New-Nose-Presets)
 * how to use my [CCE Framework](https://www.nexusmods.com/dragonagetheveilguard/mods/587) to make new nose presets. 
+
+My References
+
+[Best Armours Clothing to Replace](https://github.com/Padme4000/DAV_Guides/wiki/Best-Armours-Clothing-to-Replace)
+* quick reference for any outfits I find that are good for replacements, with their in game names + in game file you want to edit.
