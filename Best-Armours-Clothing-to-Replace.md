@@ -27,7 +27,7 @@ Rogue
 
 These are completely unique to Rook, so when mesh editing is possible you can edit these meshes. + their part appearances.
 
-## Jacket: 
+## Jacket
 
 Part Appearance:
 * Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_01
@@ -40,7 +40,7 @@ Femme Mesh:
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_bodycoat_model.rgz_mesh
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_coat_cloth.rgz_mesh
 
-## No Jacket:
+## No Jacket
 
 Part Appearance:
 * Gameplay/Equipment/Entitlements/AGT/PrtApp_Armor_GEN_a_BDY_GEN_AGT_02
@@ -50,3 +50,12 @@ Mesh:
 
 Femme Mesh:
 * factions/generic/appearances/a_bdy_gen_agt_01/models/a_bdy_gen_agt_fem_01_model.rgz_mesh
+
+## Helm
+
+Part Appearance:
+* Gameplay/Equipment/Entitlements/AGT/PrtApp_Helm_a_HLM_GEN_AGT_01
+
+Meshes:
+* factions/generic/appearances/a_hlm_gen_agt_01/models/a_hlm_gen_agt_01_model.rgz_mesh
+* factions/generic/appearances/a_hlm_gen_agt_01/models/a_hlm_gen_agt_01_sock_model.wrap_mesh
