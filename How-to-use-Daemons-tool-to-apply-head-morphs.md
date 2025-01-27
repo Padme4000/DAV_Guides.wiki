@@ -53,7 +53,7 @@ and finally the last line
 
 > all
 
-this is the file types you want the tool to dump. all means it will extract all of them. Normally what I do is change it to ebx, dump the files and then change it to res and dump them. This way not too much is being extracted that I have no use for. However if you have enough space and want to, keep it all.
+this is the file types you want the tool to dump. all means it will extract all of them. if you want you can change it to res, extract, change to ebx, extract, change to chunks, extract. If you don't want it doing all at once.
 
 ## toc_dav.exe
 
@@ -63,6 +63,8 @@ However as per the sites instructions we want to first grab the `oo2core_9_win64
 
 Keep your game directory open as we need it to extract the game files. 
 
-Go into the Win32 folder and you want to drag the .toc files over the toc_dav.exe to have it extract files from it, and let it run it's course.
+Go into the Win32 folder and you want to drag the .toc files over the toc_dav.exe to have it extract files from it, a console window will pop up.
 
 Once finished the console window will close.
+
+I suggest the globals and default toc.
