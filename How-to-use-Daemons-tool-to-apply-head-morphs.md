@@ -3,7 +3,6 @@
 * [Daemons Dragon Age Veilguard dump tools](https://reshax.com/files/file/81-dragon-age-veilguard-dumpmodel-tools/)
 * [Blender 4.1 or later (link goes to 4.1)](https://www.blender.org/download/releases/4-1/)
 * [Blender Source Tools](http://steamreview.org/BlenderSourceTools/)
-* text editing software
 
 # Facefix
 
