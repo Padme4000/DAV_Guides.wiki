@@ -7,7 +7,7 @@
 
 # Facefix
 
-So in the daemon tool download you will find a folder called facefix, first check this folder to see if the head morph you want to apply is available. If it is, you can skip to the blender steps of this guide. If not continue to the next heading.
+So in the daemon tool download you will find a folder called `facefix`, first check this folder to see if the head morph you want to apply is available. If it is, you can skip to the blender steps of this guide. If not continue to the next heading.
 
 # Dumping Game Files
 
@@ -57,6 +57,12 @@ this is the file types you want the tool to dump. all means it will extract all 
 
 ## toc_dav.exe
 
-So now you've edited the ufbe.ini we can double click the toc_dav.exe and let it run it's course.
+So now you've edited the ufbe.ini we can start extracting files from the game using the `toc_dav.exe`.
 
-If you chose all for the types for it to extract be aware it can take a long time, I advise to let your PC to run it's course while it is doing it and go do something else since it will take a lot of 
+However as per the sites instructions we want to first grab the `oo2core_9_win64.dll` from our game directory, and paste it into the same folder where the `toc_dav.exe` is. 
+
+Keep your game directory open as we need it to extract the game files. 
+
+Go into the Win32 folder and you want to drag the .toc files over the toc_dav.exe to have it extract files from it, and let it run it's course.
+
+Once finished the console window will close.
