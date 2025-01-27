@@ -20,7 +20,7 @@ When wanting to apply the morph to a mesh, I use the below export settings from 
 
 ## Blender
 
-[Mighty Morphin` DatV Heads](https://youtu.be/XjDQx9LdhgY)
+Video showing the blender steps [Mighty Morphin` DatV Heads](https://youtu.be/XjDQx9LdhgY)
 
 # Dumping Game Files
 
