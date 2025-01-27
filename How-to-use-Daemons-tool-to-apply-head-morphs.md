@@ -9,9 +9,19 @@
 
 So in the daemon tool download you will find a folder called `facefix`, first check this folder to see if the head morph you want to apply is available. If it is, you can go to the blender steps of this guide. If not go to the Dumping Game Files heading.
 
-# Blender
+# Applying the Morph
 
+You want to first export the fbx of the characters head mesh from Frosty editor. So in this example we want to export Emmrich's head from Frosty.
 
+> characters/actors/emmrich/head/models/f_hed_emmrich_head_model_mesh
+
+When wanting to apply the morph to a mesh, I use the below export settings from frosty.
+
+![2025-01-27_13h27_39](https://github.com/user-attachments/assets/16c1e325-7c59-4ef7-84ba-eba315da011d)
+
+## Blender
+
+[Mighty Morphin` DatV Heads](https://youtu.be/XjDQx9LdhgY)
 
 # Dumping Game Files
 
