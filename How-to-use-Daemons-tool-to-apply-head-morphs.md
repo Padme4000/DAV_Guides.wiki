@@ -7,7 +7,11 @@
 
 # Facefix
 
-So in the daemon tool download you will find a folder called `facefix`, first check this folder to see if the head morph you want to apply is available. If it is, you can skip to the blender steps of this guide. If not continue to the next heading.
+So in the daemon tool download you will find a folder called `facefix`, first check this folder to see if the head morph you want to apply is available. If it is, you can go to the blender steps of this guide. If not go to the Dumping Game Files heading.
+
+# Blender
+
+
 
 # Dumping Game Files
 
