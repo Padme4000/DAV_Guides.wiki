@@ -76,8 +76,8 @@ However as per the sites instructions we want to first grab the `oo2core_9_win64
 
 Keep your game directory open as we need it to extract the game files. 
 
-Go into the Win32 folder and you want to drag the .toc files over the toc_dav.exe to have it extract files from it, a console window will pop up.
+Go into the Win32 folder and you want to drag the `.toc` files over the `toc_dav.exe` to have it extract files from it, a console window will pop up.
 
 Once finished the console window will close.
 
-I suggest the globals and default toc.
+I suggest the `globals` and `default` toc. And then `Data\Win32\levels\root\rootlevel\rootlevel.toc`
